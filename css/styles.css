@@ -795,15 +795,14 @@ body {
   object-fit: cover; object-position: top center;
 }
 .zoom-stack img { position: absolute; left: 0; right: 0; top: 44px; height: calc(100% - 44px); opacity: 0; }
-.zoom-stack.is-active img { animation: zoomCycle 9s infinite; }
-.zoom-stack.is-active img:nth-of-type(2) { animation-delay: 3s; }
-.zoom-stack.is-active img:nth-of-type(3) { animation-delay: 6s; }
+.zoom-stack.is-active img { animation: zoomCycle 7s infinite; }
+.zoom-stack.is-active img:nth-of-type(2) { animation-delay: 3.5s; }
 .zoom-stack img:first-of-type { opacity: 1; }
 @keyframes zoomCycle {
   0% { opacity: 0; transform: scale(1.04); }
   6% { opacity: 1; transform: scale(1); }
-  33% { opacity: 1; }
-  39% { opacity: 0; }
+  48% { opacity: 1; }
+  54% { opacity: 0; }
   100% { opacity: 0; }
 }
 .zoom-caption {
@@ -816,9 +815,8 @@ body {
   font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em;
   color: #07070A; background: var(--lime); opacity: 0;
 }
-.zoom-stack.is-active .zoom-caption i { animation: zoomCycle 9s infinite; }
-.zoom-stack.is-active .zoom-caption i:nth-child(2) { animation-delay: 3s; }
-.zoom-stack.is-active .zoom-caption i:nth-child(3) { animation-delay: 6s; }
+.zoom-stack.is-active .zoom-caption i { animation: zoomCycle 7s infinite; }
+.zoom-stack.is-active .zoom-caption i:nth-child(2) { animation-delay: 3.5s; }
 
 .cm-writeback {
   display: block; margin-top: 10px;
