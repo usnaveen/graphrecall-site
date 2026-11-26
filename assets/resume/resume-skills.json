@@ -1,0 +1,408 @@
+{
+ "width": 1224.0,
+ "height": 1584.0,
+ "counts": {
+  "strong": 14,
+  "shaky": 11,
+  "seen": 13,
+  "unexposed": 0
+ },
+ "skills": [
+  {
+   "name": "Language Models",
+   "status": "strong",
+   "mastery": 0.844,
+   "rect": [
+    462.8,
+    273.6,
+    609.0,
+    300.0
+   ]
+  },
+  {
+   "name": "Tokenization",
+   "status": "strong",
+   "mastery": 0.773,
+   "rect": [
+    218.4,
+    299.6,
+    320.9,
+    325.9
+   ]
+  },
+  {
+   "name": "LoRA",
+   "status": "strong",
+   "mastery": 0.76,
+   "rect": [
+    709.0,
+    411.8,
+    757.0,
+    438.2
+   ]
+  },
+  {
+   "name": "Hybrid Search",
+   "status": "strong",
+   "mastery": 0.758,
+   "rect": [
+    258.7,
+    469.6,
+    373.9,
+    496.0
+   ]
+  },
+  {
+   "name": "BM25",
+   "status": "seen",
+   "mastery": 0.6,
+   "rect": [
+    559.6,
+    469.6,
+    609.7,
+    496.0
+   ]
+  },
+  {
+   "name": "HNSW",
+   "status": "strong",
+   "mastery": 0.735,
+   "rect": [
+    681.2,
+    469.6,
+    739.9,
+    496.0
+   ]
+  },
+  {
+   "name": "Retrieval-Augmented Generation",
+   "status": "seen",
+   "mastery": 0.493,
+   "rect": [
+    216.0,
+    495.6,
+    482.8,
+    521.9
+   ]
+  },
+  {
+   "name": "Feature Store",
+   "status": "shaky",
+   "mastery": 0.468,
+   "rect": [
+    292.9,
+    527.5,
+    400.6,
+    553.9
+   ]
+  },
+  {
+   "name": "Model Registry",
+   "status": "shaky",
+   "mastery": 0.451,
+   "rect": [
+    443.3,
+    527.5,
+    563.9,
+    553.9
+   ]
+  },
+  {
+   "name": "Continuous Training",
+   "status": "shaky",
+   "mastery": 0.45,
+   "rect": [
+    813.6,
+    527.5,
+    974.8,
+    553.9
+   ]
+  },
+  {
+   "name": "Model Quantization",
+   "status": "shaky",
+   "mastery": 0.342,
+   "rect": [
+    545.7,
+    585.3,
+    706.9,
+    611.7
+   ]
+  },
+  {
+   "name": "KV Cache",
+   "status": "shaky",
+   "mastery": 0.417,
+   "rect": [
+    749.6,
+    585.3,
+    831.8,
+    611.7
+   ]
+  },
+  {
+   "name": "Sentiment Analysis",
+   "status": "strong",
+   "mastery": 0.836,
+   "rect": [
+    216.0,
+    651.2,
+    377.1,
+    677.5
+   ]
+  },
+  {
+   "name": "Machine Translation",
+   "status": "strong",
+   "mastery": 0.877,
+   "rect": [
+    419.8,
+    651.2,
+    586.3,
+    677.5
+   ]
+  },
+  {
+   "name": "Logistic Regression",
+   "status": "shaky",
+   "mastery": 0.697,
+   "rect": [
+    380.3,
+    683.1,
+    534.0,
+    709.5
+   ]
+  },
+  {
+   "name": "Random Forest",
+   "status": "strong",
+   "mastery": 0.723,
+   "rect": [
+    576.7,
+    683.1,
+    695.1,
+    709.5
+   ]
+  },
+  {
+   "name": "ETL",
+   "status": "shaky",
+   "mastery": 0.383,
+   "rect": [
+    837.0,
+    683.1,
+    872.3,
+    709.5
+   ]
+  },
+  {
+   "name": "LSTM",
+   "status": "strong",
+   "mastery": 0.757,
+   "rect": [
+    587.4,
+    787.3,
+    638.6,
+    813.7
+   ]
+  },
+  {
+   "name": "Byte-Pair Encoding",
+   "status": "strong",
+   "mastery": 0.81,
+   "rect": [
+    799.7,
+    787.3,
+    957.7,
+    813.7
+   ]
+  },
+  {
+   "name": "BLEU",
+   "status": "seen",
+   "mastery": 0.6,
+   "rect": [
+    216.0,
+    813.2,
+    266.2,
+    839.6
+   ]
+  },
+  {
+   "name": "Few-Shot Prompting",
+   "status": "strong",
+   "mastery": 0.839,
+   "rect": [
+    339.8,
+    845.1,
+    509.4,
+    871.5
+   ]
+  },
+  {
+   "name": "Transformers",
+   "status": "shaky",
+   "mastery": 0.611,
+   "rect": [
+    307.0,
+    949.4,
+    421.1,
+    975.8
+   ]
+  },
+  {
+   "name": "Positional Encoding",
+   "status": "strong",
+   "mastery": 0.813,
+   "rect": [
+    431.8,
+    949.4,
+    600.4,
+    975.8
+   ]
+  },
+  {
+   "name": "Word Embeddings",
+   "status": "strong",
+   "mastery": 0.807,
+   "rect": [
+    844.8,
+    949.4,
+    1002.7,
+    975.8
+   ]
+  },
+  {
+   "name": "Cosine Similarity",
+   "status": "seen",
+   "mastery": 0.493,
+   "rect": [
+    421.1,
+    1007.2,
+    559.8,
+    1033.6
+   ]
+  },
+  {
+   "name": "Approximate Nearest Neighbor",
+   "status": "seen",
+   "mastery": 0.493,
+   "rect": [
+    574.8,
+    1007.2,
+    837.3,
+    1033.6
+   ]
+  },
+  {
+   "name": "ZenML",
+   "status": "shaky",
+   "mastery": 0.317,
+   "rect": [
+    658.0,
+    1065.1,
+    717.8,
+    1091.5
+   ]
+  },
+  {
+   "name": "Docker",
+   "status": "seen",
+   "mastery": 0.6,
+   "rect": [
+    728.5,
+    1065.1,
+    789.3,
+    1091.5
+   ]
+  },
+  {
+   "name": "Kubernetes",
+   "status": "seen",
+   "mastery": 0.6,
+   "rect": [
+    799.9,
+    1065.1,
+    898.1,
+    1091.5
+   ]
+  },
+  {
+   "name": "Terraform",
+   "status": "seen",
+   "mastery": 0.6,
+   "rect": [
+    908.8,
+    1065.1,
+    993.1,
+    1091.5
+   ]
+  },
+  {
+   "name": "Model Parallelism",
+   "status": "strong",
+   "mastery": 0.83,
+   "rect": [
+    222.7,
+    1097.0,
+    374.2,
+    1123.4
+   ]
+  },
+  {
+   "name": "Tensor Parallelism",
+   "status": "shaky",
+   "mastery": 0.315,
+   "rect": [
+    384.9,
+    1097.0,
+    543.8,
+    1123.4
+   ]
+  },
+  {
+   "name": "Python",
+   "status": "seen",
+   "mastery": 0.6,
+   "rect": [
+    335.8,
+    1128.9,
+    395.5,
+    1155.3
+   ]
+  },
+  {
+   "name": "PyTorch",
+   "status": "seen",
+   "mastery": 0.6,
+   "rect": [
+    406.2,
+    1128.9,
+    477.7,
+    1155.3
+   ]
+  },
+  {
+   "name": "SQL",
+   "status": "seen",
+   "mastery": 0.6,
+   "rect": [
+    488.4,
+    1128.9,
+    526.8,
+    1155.3
+   ]
+  },
+  {
+   "name": "PostgreSQL",
+   "status": "seen",
+   "mastery": 0.6,
+   "rect": [
+    537.5,
+    1128.9,
+    642.0,
+    1155.3
+   ]
+  }
+ ]
+}
