@@ -270,7 +270,7 @@ function initClaudeMcpLoop() {
   const scenarios = [
     {
       user: 'Explain Speculative Decoding based on what I already know.',
-      tool: 'Used GraphRecall MCP · checked 4 concepts',
+      tool: 'Asked GraphRecall what you know about this paper’s 4 key ideas',
       pills: [
         { label: 'Attention · Strong', cls: 'strong' },
         { label: 'KV Cache · Shaky', cls: 'shaky' },
@@ -278,11 +278,11 @@ function initClaudeMcpLoop() {
         { label: 'Speculative Decoding · New', cls: 'new' },
       ],
       reply:
-        'You already have <strong>Attention</strong> down, so let’s skip transformer basics. Quick refresher on your two shaky spots first: <strong>KV Cache</strong> stores past keys/values so each step only computes new tokens, and <strong>Rejection Sampling</strong> guarantees exact output distribution when a small draft model guesses ahead for the large model to verify in one pass.',
+        'You already know <strong>Attention</strong>, so I’ll skip the basics. Two quick refreshers first: a <strong>KV cache</strong> keeps past keys and values so each step only computes the new token, and <strong>rejection sampling</strong> keeps the output exact. Now the new idea: a small draft model guesses a few tokens, and the big model checks them all in one pass…<span class="cm-writeback">↳ Saved to your graph: you’ve now seen Speculative Decoding</span>',
     },
     {
       user: 'Quiz me on the weakest parts of my ML resume before tomorrow’s interview.',
-      tool: 'Used GraphRecall MCP · checked 58 resume skills',
+      tool: 'Asked GraphRecall which resume skills are shaky',
       pills: [
         { label: 'LoRA · Strong', cls: 'strong' },
         { label: 'Feature Store · Shaky', cls: 'shaky' },

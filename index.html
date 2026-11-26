@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GraphRecall — Everything you learn, remembered and connected</title>
+  <title>GraphRecall — an active graph of everything you learn</title>
   <meta name="description" content="GraphRecall turns everything you read into a living knowledge graph, brings concepts back in a calm daily feed, and gives every AI you use a live snapshot of what you know over MCP.">
   <meta name="theme-color" content="#07070A">
   <link rel="icon" type="image/png" href="assets/brand/favicon.png">
@@ -30,61 +30,46 @@
       </a>
 
       <div class="nav-links">
-        <a href="#demo">Demo</a>
-        <a href="#features">Features</a>
+        <a href="#features">How it works</a>
         <a href="#mcp">MCP</a>
+        <a href="#hood">Under the hood</a>
       </div>
 
-      <a class="btn-nav-cta" href="#early-access">Get early access</a>
+      <a class="btn-nav-cta" href="https://github.com/usnaveen/GraphRecall" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </header>
 
   <main id="main-content">
     <!-- ================================================================
-         1. HERO + 65s LAUNCH FILM
+         1. HERO
          ================================================================ -->
     <section id="top" class="hero-section">
       <div class="container">
         <h1 class="hero-title">
-          Everything you learn.<br>
-          <span class="text-gradient-lime">Remembered and connected.</span>
+          Graphs are everywhere.<br>
+          <span class="text-gradient-lime">Most are pictures, not memory.</span>
         </h1>
 
         <p class="hero-subtitle">
-          GraphRecall turns your reading into a living knowledge graph, brings concepts back in a calm daily feed, and gives every AI you use a real snapshot of what you know.
+          GraphRecall builds an <strong>active</strong> graph of every concept you’ve been exposed to, and brings it back to you: in a feed you actually open, an assistant that knows what you know, and every AI you use.
         </p>
 
         <div class="hero-actions">
-          <a class="btn-cta" href="#early-access">
-            <span>Get early access</span>
+          <a class="btn-cta" href="#features">
+            <span>See how it works</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              <path d="M12 5v14"/><path d="m5 12 7 7 7-7"/>
             </svg>
           </a>
-          <a class="btn-secondary" href="#features">
-            Explore the app ↓
-          </a>
+          <a class="btn-secondary" href="https://github.com/usnaveen/GraphRecall" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn-secondary" href="https://github.com/usnaveen/GraphRecall/blob/main/docs/GraphRecall-What-Makes-It-Special.pdf" target="_blank" rel="noopener">The story behind it ↗</a>
         </div>
 
-        <!-- 65s Launch Film -->
-        <div id="demo" class="video-stage">
-          <div class="video-viewport">
-            <video
-              id="launch-video"
-              class="hero-video"
-              playsinline
-              preload="metadata"
-              poster="assets/video/poster.jpg"
-            >
-              <source src="assets/video/graphrecall-launch.mp4" type="video/mp4">
-            </video>
-            <button id="video-play-overlay" class="video-overlay-btn" type="button" aria-label="Play 65-second GraphRecall product demo">
-              <span class="play-glass-orb" aria-hidden="true">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M8 5.5v13l10.5-6.5L8 5.5z"/></svg>
-              </span>
-              <span class="video-badge-label">Watch the 65s film</span>
-            </button>
-          </div>
+        <!-- Hero: three real screens from the current build -->
+        <div id="demo" class="hero-phones" aria-label="GraphRecall on iPhone">
+          <figure class="mini-phone tilt-left"><img src="assets/screens/app-graph.jpg" alt="Graph: named communities of concepts"></figure>
+          <figure class="mini-phone center"><img src="assets/screens/app-feed.jpg" alt="Feed: a video from a channel you follow, matched to concepts in your graph"></figure>
+          <figure class="mini-phone tilt-right"><img src="assets/screens/app-graph-focus.jpg" alt="One concept with its prerequisites and what it unlocks"></figure>
         </div>
       </div>
     </section>
@@ -107,29 +92,36 @@
               <div class="iphone18-screen">
                 <div class="dynamic-island" aria-hidden="true"></div>
 
-                <!-- Slide 0: Live Knowledge Graph Video -->
-                <div class="phone-slide is-active" data-slide-index="0">
-                  <video class="phone-video" autoplay muted loop playsinline preload="auto">
-                    <source src="assets/clips/graph.mp4" type="video/mp4">
-                  </video>
+                <!-- Slide 0: Create -->
+                <div class="phone-slide screen-slide is-active" data-slide-index="0">
+                  <img src="assets/screens/app-create.jpg" alt="Create: concepts, text, URL, YouTube, chat, file, scan, voice, LeetCode">
                 </div>
 
-                <!-- Slide 1: Live Active Recall Feed Video -->
-                <div class="phone-slide" data-slide-index="1">
-                  <video class="phone-video" muted loop playsinline preload="metadata">
-                    <source src="assets/clips/feed.mp4" type="video/mp4">
-                  </video>
+                <!-- Slide 1: Graph, zooming from communities to one concept -->
+                <div class="phone-slide screen-slide zoom-stack" data-slide-index="1">
+                  <img src="assets/screens/app-graph.jpg" alt="All communities">
+                  <img src="assets/screens/app-graph-cluster.jpg" alt="Inside one community">
+                  <img src="assets/screens/app-graph-focus.jpg" alt="One concept and its nearest links">
+                  <span class="zoom-caption" aria-hidden="true"><i>Communities</i><i>Inside one</i><i>One concept</i></span>
                 </div>
 
-                <!-- Slide 2: Live GraphRAG Assistant Video -->
-                <div class="phone-slide" data-slide-index="2">
-                  <video class="phone-video" muted loop playsinline preload="metadata">
-                    <source src="assets/clips/assistant.mp4" type="video/mp4">
-                  </video>
+                <!-- Slide 2: Feed -->
+                <div class="phone-slide screen-slide" data-slide-index="2">
+                  <img src="assets/screens/app-feed.jpg" alt="Feed card: a YouTube talk matched to Language Model in your graph">
                 </div>
 
-                <!-- Slide 3: Live Animated Multi-Cursor Resume Scan inside iPhone -->
-                <div class="phone-slide phone-resume-slide" data-slide-index="3">
+                <!-- Slide 3: Assistant -->
+                <div class="phone-slide screen-slide" data-slide-index="3">
+                  <img src="assets/screens/app-assistant.jpg" alt="Assistant grounded in your graph and notes">
+                </div>
+
+                <!-- Slide 4: Profile -->
+                <div class="phone-slide screen-slide" data-slide-index="4">
+                  <img src="assets/screens/app-profile.jpg" alt="Profile: knowledge map by status, resume, education, projects, LeetCode">
+                </div>
+
+                <!-- Slide 5: Animated resume scan -->
+                <div class="phone-slide phone-resume-slide" data-slide-index="5">
                   <div class="phone-resume-chrome">
                     <span class="pr-title">Resume Check</span>
                     <span class="pr-counts">
@@ -169,62 +161,76 @@
           <!-- Right: Clean Feature Explanation & Controls -->
           <div class="feature-copy-col">
             <div class="feature-tabs" role="tablist" aria-label="Choose feature">
-              <button class="feature-tab is-active" type="button" role="tab" aria-selected="true" data-go-slide="0">Graph</button>
-              <button class="feature-tab" type="button" role="tab" aria-selected="false" data-go-slide="1">Feed</button>
-              <button class="feature-tab" type="button" role="tab" aria-selected="false" data-go-slide="2">Assistant</button>
-              <button class="feature-tab" type="button" role="tab" aria-selected="false" data-go-slide="3">Resume</button>
+              <button class="feature-tab is-active" type="button" role="tab" aria-selected="true" data-go-slide="0">Create</button>
+              <button class="feature-tab" type="button" role="tab" aria-selected="false" data-go-slide="1">Graph</button>
+              <button class="feature-tab" type="button" role="tab" aria-selected="false" data-go-slide="2">Feed</button>
+              <button class="feature-tab" type="button" role="tab" aria-selected="false" data-go-slide="3">Assistant</button>
+              <button class="feature-tab" type="button" role="tab" aria-selected="false" data-go-slide="4">Profile</button>
+              <button class="feature-tab" type="button" role="tab" aria-selected="false" data-go-slide="5">Resume</button>
             </div>
 
             <div class="copy-stage">
               <article class="copy-slide is-active" data-copy-index="0">
-                <span class="section-kicker">01 · Knowledge Graph</span>
-                <h2 class="feature-title">See how everything you know fits together.</h2>
-                <p class="feature-lead">
-                  Zoom out across your entire mind, dive into one clean community at a time, and tap any concept to pull up its prerequisites, definitions, and what it unlocks next.
-                </p>
+                <span class="section-kicker">01 · Put anything in</span>
+                <h2 class="feature-title">However you learn, it goes in.</h2>
+                <p class="feature-lead">Type a few concepts, paste a link, share a YouTube video, upload a whole book, scan a page or just talk.</p>
                 <ul class="feature-points">
-                  <li>Named communities stay cleanly separated — never a tangled hairball.</li>
-                  <li>Directed links show what comes before what, and where gaps sit.</li>
-                  <li>Tap any node to inspect your mastery and jump straight to source notes.</li>
+                  <li>Text, URLs, YouTube, chat exports, PDFs, photos and voice.</li>
+                  <li>Share to GraphRecall from any app.</li>
+                  <li>LeetCode by number: type 146 and the rest fills in.</li>
                 </ul>
               </article>
 
               <article class="copy-slide" data-copy-index="1">
-                <span class="section-kicker">02 · Daily Feed</span>
-                <h2 class="feature-title">Scroll what you learned instead of doomscrolling.</h2>
-                <p class="feature-lead">
-                  Your notes come back as bite-sized cards — quick quizzes, visual concept maps, explainers, and interactive recall checks timed right before you forget.
-                </p>
+                <span class="section-kicker">02 · It becomes your graph</span>
+                <h2 class="feature-title">Every concept finds its place.</h2>
+                <p class="feature-lead">Each concept joins a node you already have, or becomes a new one, linked by what it needs and what it unlocks.</p>
                 <ul class="feature-points">
-                  <li>Natural stacked posts with Apple’s native stepped recall slider.</li>
-                  <li>Fades shaky prerequisites back to the top before harder topics appear.</li>
-                  <li>Tap <strong>Remind me</strong> on anything to bring it back tomorrow or next week.</li>
+                  <li>Named communities, spread apart. Tap one to go inside.</li>
+                  <li>Typed arrows: prerequisite of, subtopic of, builds on.</li>
+                  <li>Tap a concept to see only its nearest links and your mastery.</li>
                 </ul>
               </article>
 
               <article class="copy-slide" data-copy-index="2">
-                <span class="section-kicker">03 · Personal Assistant</span>
-                <h2 class="feature-title">Ask anything. Answered from your own notes.</h2>
-                <p class="feature-lead">
-                  Instead of generic web answers, GraphRecall searches your graph and readings first, cites the exact notes it used, and suggests the next question worth asking.
-                </p>
+                <span class="section-kicker">03 · It comes back to you</span>
+                <h2 class="feature-title">A feed you actually want to open.</h2>
+                <p class="feature-lead">It scrolls like social media and works like spaced repetition. No goal rings, no streak guilt: built for brains that wander.</p>
                 <ul class="feature-points">
-                  <li>Grounded directly in your books, papers, highlights, and links.</li>
-                  <li>Readable math, crisp citations, and graph-aware follow-up chips.</li>
-                  <li>Spots prerequisites you’re shaky on and offers to refresh them first.</li>
+                  <li>Concept cards, quizzes, runnable code, figures from your own papers.</li>
+                  <li>Videos and articles from sources you follow, matched to your graph.</li>
+                  <li>Rate recall on a slider. Slip on something, and its shaky prerequisites come back first.</li>
                 </ul>
               </article>
 
               <article class="copy-slide" data-copy-index="3">
-                <span class="section-kicker">04 · Resume Check</span>
-                <h2 class="feature-title">Know which resume skills you can actually back up.</h2>
-                <p class="feature-lead">
-                  Drop in your resume PDF and watch every claimed skill get checked against your real recall history — highlighted green for strong, amber for seen, and red for shaky.
-                </p>
+                <span class="section-kicker">04 · An assistant that knows you</span>
+                <h2 class="feature-title">Answers from your own notes.</h2>
+                <p class="feature-lead">It searches your graph and readings first, cites what it used, and knows where you’re strong and where you’re shaky.</p>
                 <ul class="feature-points">
-                  <li>Contact details strip locally; your PDF stays on your device.</li>
-                  <li>Instantly surfaces rusty claims before an interview or exam.</li>
-                  <li>Turn any red highlight into targeted review cards in one tap.</li>
+                  <li>Hybrid GraphRAG: vectors, keywords and the graph, fused.</li>
+                  <li>“Ask next” comes from your graph, not a second model call.</li>
+                  <li>Math and code that are easy to read.</li>
+                </ul>
+              </article>
+
+              <article class="copy-slide" data-copy-index="4">
+                <span class="section-kicker">05 · Your profile, measured</span>
+                <h2 class="feature-title">See what you actually know.</h2>
+                <p class="feature-lead">Every concept is strong, shaky, seen or new, based on evidence: reviews, quiz answers, code results.</p>
+                <ul class="feature-points">
+                  <li>Education, projects and LeetCode in one place.</li>
+                  <li>A daily limit instead of an endless backlog.</li>
+                </ul>
+              </article>
+
+              <article class="copy-slide" data-copy-index="5">
+                <span class="section-kicker">06 · Resume check</span>
+                <h2 class="feature-title">Know which skills you can defend.</h2>
+                <p class="feature-lead">Every skill on your resume is checked against that evidence: strong, seen or shaky.</p>
+                <ul class="feature-points">
+                  <li>Contact details are removed before analysis.</li>
+                  <li>Find the rusty claims before an interview does.</li>
                 </ul>
               </article>
             </div>
@@ -232,10 +238,12 @@
             <!-- Swipe Controls + Dots -->
             <div class="carousel-controls">
               <div class="carousel-dots" role="tablist" aria-label="Slide indicators">
-                <button class="c-dot is-active" type="button" aria-label="Slide 1: Graph" data-go-slide="0"></button>
-                <button class="c-dot" type="button" aria-label="Slide 2: Feed" data-go-slide="1"></button>
-                <button class="c-dot" type="button" aria-label="Slide 3: Assistant" data-go-slide="2"></button>
-                <button class="c-dot" type="button" aria-label="Slide 4: Resume" data-go-slide="3"></button>
+                <button class="c-dot is-active" type="button" aria-label="Create" data-go-slide="0"></button>
+                <button class="c-dot" type="button" aria-label="Graph" data-go-slide="1"></button>
+                <button class="c-dot" type="button" aria-label="Feed" data-go-slide="2"></button>
+                <button class="c-dot" type="button" aria-label="Assistant" data-go-slide="3"></button>
+                <button class="c-dot" type="button" aria-label="Profile" data-go-slide="4"></button>
+                <button class="c-dot" type="button" aria-label="Resume" data-go-slide="5"></button>
               </div>
 
               <div class="carousel-arrows">
@@ -450,32 +458,50 @@
     <div class="section-divider" aria-hidden="true"></div>
 
     <!-- ================================================================
-         4. EARLY ACCESS
+         4. UNDER THE HOOD + READ MORE
          ================================================================ -->
-    <section id="early-access" class="section early-section">
+    <section id="hood" class="section hood-section">
       <div class="container">
-        <div class="glass-panel early-card">
-          <h2 class="early-title">Get early access to GraphRecall.</h2>
-          <p class="early-sub">
-            Built for people who learn deeply and want their memory — and their AI — to keep up.
-          </p>
+        <div class="section-header-center">
+          <span class="section-kicker">Under the hood</span>
+          <h2 class="section-title">Small models, used carefully.</h2>
+          <p class="section-lead">A native iOS 26 app on FastAPI, PostgreSQL with pgvector, Neo4j and Gemini.</p>
+        </div>
 
-          <form id="early-form" class="early-form" novalidate>
-            <label class="sr-only" for="early-email">Email address</label>
-            <input
-              id="early-email"
-              class="early-input"
-              type="email"
-              placeholder="you@domain.com"
-              autocomplete="email"
-              required
-            >
-            <button class="btn-cta" type="submit">Request access</button>
-          </form>
-          <p id="early-status" class="early-status" aria-live="polite"></p>
+        <div class="hood-grid">
+          <article class="glass-panel hood-card">
+            <h3>Hybrid GraphRAG</h3>
+            <p>Vector search, full-text search and a graph boost, fused with reciprocal rank fusion, then reranked and diversified.</p>
+          </article>
+          <article class="glass-panel hood-card">
+            <h3>Routing without an LLM</h3>
+            <p>A small TF-IDF classifier in plain numpy decides what kind of question it is. A model is asked only when it’s unsure.</p>
+          </article>
+          <article class="glass-panel hood-card">
+            <h3>Caches that can’t go stale</h3>
+            <p>Answers are cached per version of your notes, so a deleted note is never served back to you.</p>
+          </article>
+          <article class="glass-panel hood-card">
+            <h3>Zero-token follow-ups</h3>
+            <p>“Ask next” is picked from your graph: a shaky prerequisite, an unstudied subtopic, what it unlocks.</p>
+          </article>
+          <article class="glass-panel hood-card">
+            <h3>Spaced repetition that backtracks</h3>
+            <p>FSRS schedules every concept. When recall slips, the prerequisites underneath come back first.</p>
+          </article>
+          <article class="glass-panel hood-card">
+            <h3>A knowledge frontier for agents</h3>
+            <p>15 MCP tools with scoped keys and OAuth 2.1. Agents can read what you know and record what you learned.</p>
+          </article>
+        </div>
 
-          <div class="early-links">
-            <a href="https://github.com/usnaveen/GraphRecall" target="_blank" rel="noopener">Explore the code on GitHub ↗</a>
+        <div class="glass-panel early-card read-card">
+          <h2 class="early-title">Read more.</h2>
+          <p class="early-sub">Why I built it, and how it works.</p>
+          <div class="read-links">
+            <a class="btn-cta" href="https://github.com/usnaveen/GraphRecall/blob/main/docs/GraphRecall-What-Makes-It-Special.pdf" target="_blank" rel="noopener">What makes it special ↗</a>
+            <a class="btn-secondary" href="https://github.com/usnaveen/GraphRecall/blob/main/docs/TECHNICAL-REPORT.md" target="_blank" rel="noopener">Technical report ↗</a>
+            <a class="btn-secondary" href="https://github.com/usnaveen/GraphRecall" target="_blank" rel="noopener">Code on GitHub ↗</a>
           </div>
         </div>
       </div>
@@ -486,9 +512,10 @@
     <div class="container footer-inner">
       <span class="footer-brand">GraphRecall</span>
       <nav class="footer-links" aria-label="Footer">
-        <a href="#demo">Demo</a>
-        <a href="#features">Features</a>
+        <a href="#features">How it works</a>
         <a href="#mcp">MCP</a>
+        <a href="#hood">Under the hood</a>
+        <a href="https://github.com/usnaveen/GraphRecall/blob/main/docs/TECHNICAL-REPORT.md" target="_blank" rel="noopener">Technical report</a>
         <a href="https://github.com/usnaveen/GraphRecall" target="_blank" rel="noopener">GitHub</a>
       </nav>
       <a class="footer-author" href="https://github.com/usnaveen" target="_blank" rel="noopener">Built by Naveen U S</a>
