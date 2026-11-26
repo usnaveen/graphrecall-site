@@ -263,12 +263,12 @@
             <p>Computes memory stability and intervals via FSRS (<code>spaced_repetition.py</code>), automatically backtracking along prerequisite edges when recall slips.</p>
           </article>
           <article class="glass-panel eng-card">
-            <h3>Scoped MCP Server + OAuth 2.1</h3>
-            <p>Exposes read-only knowledge mastery and Agent Inbox card staging via scoped <code>grk_</code> keys to Claude Code, Cursor, or any MCP client. OAuth 2.1 + PKCE is built in code (not yet publicly hosted).</p>
+            <h3>Scoped MCP + Knowledge Frontier</h3>
+            <p>Exposes <code>get_knowledge_frontier</code> (anchors, shaky frontier, gaps, misconceptions, provenance, profile hash) and <code>record_exposure</code> write-back via scoped <code>grk_</code> keys. OAuth 2.1 + PKCE is built in code (not yet publicly hosted).</p>
           </article>
           <article class="glass-panel eng-card">
-            <h3>Native iOS 26 + Graph Backend</h3>
-            <p>SwiftUI with Liquid Glass, interactive graph canvas, FastAPI, PostgreSQL with <code>pgvector</code>, and Neo4j storing concepts and typed relationships.</p>
+            <h3>Hierarchical Graph, Dictation &amp; Nightly Batch</h3>
+            <p>Serves Subject → Community → Concept hierarchy &amp; recall-outline APIs, live dictation-to-graph SSE streaming, generalized RSS/Medium/YouTube + signed newsletter webhooks, and Flash-Lite nightly batch runs with <code>usage_daily</code> cost tracking (backend APIs shipped; iOS UI wiring next).</p>
           </article>
         </div>
       </div>
@@ -282,14 +282,12 @@
         <div class="glass-panel next-panel">
           <div class="next-header">
             <span class="section-kicker">What’s Next (Not Yet Shipped)</span>
-            <h2 class="section-title-sm">Planned after the current v3 build</h2>
+            <h2 class="section-title-sm">Remaining client &amp; deployment wiring</h2>
           </div>
           <ul class="next-list">
-            <li>Live dictation-to-graph capture that wires concepts and inferred relationships in real time.</li>
-            <li>Zoomable three-level hierarchy (Subject → Named Community → Concept) in the graph view.</li>
-            <li>Newsletter forwarding ingestion and unified any-link digestion on overnight batch models.</li>
-            <li>Per-question “knowledge frontier” MCP context contract (anchors, shaky frontier, blind spots, provenance).</li>
-            <li>Published retrieval recall and grounded-citation benchmark scores from the evaluation harness.</li>
+            <li>iOS SwiftUI wiring for the new hierarchical zoom, live dictation-to-graph stream, and overnight telemetry views.</li>
+            <li>Live Cloudflare Email Routing domain, public Tunnel/OAuth hosting for Claude.ai/ChatGPT connectors, and server-side Resume PDF storage.</li>
+            <li>Published retrieval recall and grounded-citation benchmark scores once paid Gemini billing is enabled.</li>
           </ul>
         </div>
       </div>
