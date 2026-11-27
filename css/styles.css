@@ -1,3 +1,7 @@
+@font-face {
+  font-family: "Retimoa"; src: url("../assets/fonts/Retimoa.otf") format("opentype");
+  font-display: swap;
+}
 /* ============================================================================
    GraphRecall — Clean Product Showcase (graphrecall.online)
    ============================================================================ */
@@ -854,3 +858,10 @@ body {
 }
 .film-frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
 @media (max-width: 640px) { .film-frame { border-radius: 14px; margin-top: 24px; } }
+
+/* The app's wordmark font, for the brand name */
+.nav-brand .wordmark, .footer-brand {
+  font-family: "Retimoa", var(--font-sans); font-weight: 400;
+  text-transform: uppercase; letter-spacing: 0.03em; line-height: 1;
+}
+.nav-brand .wordmark { font-size: 1.05rem; padding-top: 2px; }
