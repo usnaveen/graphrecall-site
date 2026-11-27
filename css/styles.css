@@ -844,3 +844,13 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .zoom-stack.is-active img, .zoom-stack.is-active .zoom-caption i { animation: none; }
 }
+
+/* The film */
+.film-section { padding-top: 64px; }
+.film-frame {
+  margin: 36px auto 0; max-width: 1040px; border-radius: 22px; overflow: hidden;
+  border: 1px solid rgba(184, 242, 58, 0.28); background: #000;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.6), 0 0 80px rgba(184, 242, 58, 0.08);
+}
+.film-frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
+@media (max-width: 640px) { .film-frame { border-radius: 14px; margin-top: 24px; } }
